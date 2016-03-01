@@ -1,5 +1,3 @@
-## <a name="overview"></a>Generator Overview
-
 This generator will scaffold out a project folder to get you up and running with Foundation and Browserify, along with a number of other tools. Here's a brief overview of what each component does, starting with the generator itself:
 
 #### Yeoman Project Generator
