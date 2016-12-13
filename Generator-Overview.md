@@ -72,6 +72,6 @@ Source Maps allow us to better debug production-ready minified code with ease by
 
 If you're in need of icons, chances are [Font Awesome](https://fortawesome.github.io/Font-Awesome/) has you covered.
 
-#### Jade Template Engine
+#### Pug Template Engine
 
-The [Jade](http://jade-lang.com/) template engine is a common HTML template language for Node.js projects.
+The [Pug](https://pugjs.org/api/getting-started.html) template engine is a common HTML template language for Node.js projects. Pug was formerly known as Jade.
